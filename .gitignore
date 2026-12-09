@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+*/node_modules/
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.key
+*.crt
+*.p12
+
+# Build outputs
+dist/
+build/
+*/dist/
+*/build/
+
+# Uploads & runtime artifacts
+backend/uploads/*
+!backend/uploads/.gitkeep
+*.log
+npm-debug.log*
+.cache/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
